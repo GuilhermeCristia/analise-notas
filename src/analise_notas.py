@@ -16,7 +16,7 @@ def analisar_notas():
 
     # Estatísticas gerais
     total_alunos = len(dados)
-    aprovados = sum(dados['Situação'] == 'Aprovado')
+    aprovados = sum(dados['Situação'] == 'Aprovado') 
     reprovados = total_alunos - aprovados
     media_turma = dados['Média'].mean().round(2)
 
